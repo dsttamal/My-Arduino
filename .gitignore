@@ -75,3 +75,5 @@ $RECYCLE.BIN/
 # Windows shortcuts
 *.lnk
 arduino_yun/Arudino_Yun_Yeelink_WeChat_Temboo_IFTTT/password.h
+config.bat
+node_modules
